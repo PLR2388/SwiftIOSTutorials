@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		2A112F5A2A4D2AD200325D62 /* SwiftUIView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A112F592A4D2AD200325D62 /* SwiftUIView.swift */; };
 		2A6D20C329852EB600D76615 /* DiceRollerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6D20C229852EB600D76615 /* DiceRollerApp.swift */; };
 		2A6D20C529852EB600D76615 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6D20C429852EB600D76615 /* ContentView.swift */; };
 		2A6D20C729852EB600D76615 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2A6D20C629852EB600D76615 /* Assets.xcassets */; };
@@ -17,6 +18,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		2A112F592A4D2AD200325D62 /* SwiftUIView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftUIView.swift; sourceTree = "<group>"; };
 		2A6D20BF29852EB600D76615 /* DiceRoller.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DiceRoller.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2A6D20C229852EB600D76615 /* DiceRollerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceRollerApp.swift; sourceTree = "<group>"; };
 		2A6D20C429852EB600D76615 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -66,6 +68,7 @@
 				2A6D20C929852EB600D76615 /* Preview Content */,
 				2A6D20D129852F0B00D76615 /* FileManagerExt.swift */,
 				2A6D20D52985313300D76615 /* ChooseDiceView.swift */,
+				2A112F592A4D2AD200325D62 /* SwiftUIView.swift */,
 			);
 			path = DiceRoller;
 			sourceTree = "<group>";
@@ -150,6 +153,7 @@
 			files = (
 				2A6D20D62985313300D76615 /* ChooseDiceView.swift in Sources */,
 				2A6D20C529852EB600D76615 /* ContentView.swift in Sources */,
+				2A112F5A2A4D2AD200325D62 /* SwiftUIView.swift in Sources */,
 				2A6D20D4298530A400D76615 /* ContentView-ViewModel.swift in Sources */,
 				2A6D20D229852F0B00D76615 /* FileManagerExt.swift in Sources */,
 				2A6D20C329852EB600D76615 /* DiceRollerApp.swift in Sources */,
